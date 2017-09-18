@@ -1,4 +1,4 @@
-## Welcome to Rainier-cfh wiki!
+Welcome to Rainier-cfh wiki!
 
 # Table Of Contents
 
