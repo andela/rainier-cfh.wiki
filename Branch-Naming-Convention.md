@@ -1,9 +1,9 @@
 #Branch Naming
 Branches created should be named using this format:
-    <story type>/<story id>/<3-4 word story description>
+> <story type>/<story id>/<3-4 word story description>
 
 #Example
-     chore/213289241/hello-rainier-team
+chore/213289241/hello-rainier-team
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters:
 
