@@ -1,7 +1,6 @@
 ## Welcome to Rainier-cfh wiki!
 
 # Table Of Contents
-***
 
 1. Branch Naming Convention
 2. Commit Message Convention
