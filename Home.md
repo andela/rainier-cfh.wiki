@@ -2,6 +2,6 @@ Welcome to Rainier-cfh wiki!
 
 # Table Of Contents
 
-1. 
+1. [Branch Naming Convention](https://github.com/andela/rainier-cfh/wiki/Branch-Naming-Convention)
 2. Commit Message Convention
 3. Pull Request Naming and Description Convention
